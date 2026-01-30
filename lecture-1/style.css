@@ -1,0 +1,31 @@
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-size: calc(10px + 2vmin);
+  
+}
+
+.card{
+  width: 500px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(green, blue);
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  transition: 0.3s;
+
+}
+
+.card:hover{
+  transform: scale(1.1);
+}
+
+.card-img{
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
